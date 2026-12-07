@@ -1,5 +1,8 @@
 # bAIkilah — AI Property Defect Inspection
 
+The name comes from the Malay word *baikilah* — "get it fixed". The
+capitalized **AI** in bAIkilah marks the AI service at the heart of the app.
+
 bAIkilah turns building defect inspection into a five-minute job: photograph a
 defect, get an instant AI assessment (category, severity, description,
 recommendation), then find contractors who can fix it. Inspections are stored
