@@ -6,6 +6,9 @@ recommendation), then find contractors who can fix it. Inspections are stored
 per user and can be exported as a branded PDF report or shared via a
 contractor link.
 
+**Live demo: <https://baikilah-auth-test.vercel.app/>** — running on Vercel
+with the real login system and ILMU AI vision APIs.
+
 ## Features
 
 - **Email & password authentication** — better-auth sessions via encrypted
@@ -83,18 +86,19 @@ BETTER_AUTH_SECRET=<any random string ≥ 32 chars>
 Run `npx prisma migrate deploy` once, `npm run dev`, and create an account at
 `/signup`. No AI key, blob token or cloud database needed.
 
-### Sample account
+### Sample account (offline setup only)
 
-Log in without registering your own credentials:
+Log in to the local offline setup without registering your own credentials:
 
 | Field | Value |
 | --- | --- |
 | Email | `a@a.com` |
 | Password | `111111111111` (twelve 1s) |
 
-Works on the offline setup above (created in the embedded Postgres). If you
-point the app at your own empty database, create the sample account via the
-signup page once.
+This account lives in the embedded Postgres used by the offline setup above.
+The [live demo](https://baikilah-auth-test.vercel.app/) uses a separate cloud
+database — sign up there with your own email, or if you point the app at your
+own empty database, create the account via the signup page once.
 
 ### Environment variables (`.env` — never commit it)
 
@@ -131,7 +135,7 @@ no browser bar.
 
 **iPhone and iPad (Safari)**
 
-1. Open Safari and go to the bAIkilah website.
+1. Open Safari and go to <https://baikilah-auth-test.vercel.app/>.
 2. Tap the Share button (the square with an arrow pointing up).
 3. Scroll down and tap **Add to Home Screen**. (If you don't see it, scroll
    to the bottom, tap **Edit Actions**, and add it.)
@@ -139,7 +143,7 @@ no browser bar.
 
 **Android (Chrome)**
 
-1. Open Google Chrome and go to the bAIkilah website.
+1. Open Google Chrome and go to <https://baikilah-auth-test.vercel.app/>.
 2. Tap the three dots in the top-right corner.
 3. Tap **Add to Home screen** (or **Install and create shortcut**).
 4. Edit the name if needed and tap **Add** or **Install**.
